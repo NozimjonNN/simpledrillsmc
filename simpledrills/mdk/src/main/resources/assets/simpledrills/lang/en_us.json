@@ -1,0 +1,9 @@
+{
+  "block.simpledrills.drill_t1": "Simple Drill T1",
+  "block.simpledrills.drill_t2": "Simple Drill T2",
+  "block.simpledrills.drill_t3": "Simple Drill T3",
+  "item.simpledrills.speed_upgrade": "Speed Upgrade",
+  "item.simpledrills.luck_upgrade": "Luck Upgrade",
+  "block.simpledrills.drill": "Drill Terminal",
+  "itemGroup.simpledrills": "Simple Drills"
+}

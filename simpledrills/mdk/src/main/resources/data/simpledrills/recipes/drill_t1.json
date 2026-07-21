@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ada"
+  ],
+  "key": {
+    "a": { "item": "minecraft:iron_block" },
+    "b": { "item": "minecraft:redstone_block" },
+    "c": { "item": "minecraft:diamond" },
+    "d": { "item": "minecraft:iron_pickaxe" }
+  },
+  "result": { "id": "simpledrills:drill_t1" }
+}
