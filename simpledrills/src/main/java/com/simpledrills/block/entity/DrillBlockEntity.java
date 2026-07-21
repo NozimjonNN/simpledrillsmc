@@ -122,8 +122,9 @@ implements MenuProvider {
         }
     }
 
+    @Override
     public Component getDisplayName() {
-        return Component.translatable((String)"block.simpledrills.drill");
+        return Component.translatable("block.simpledrills.drill_t" + ((DrillBlock) getBlockState().getBlock()).getTier());
     }
 
     @Nullable
