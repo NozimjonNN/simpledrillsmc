@@ -1,0 +1,24 @@
+modLoader="java"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="simpledrills"
+version="1.0.0"
+displayName="Simple Drills"
+authors="Manus AI"
+description="Industrial Minimalism drills for infinite resource extraction."
+
+[[dependencies.simpledrills]]
+modId="neoforge"
+type="required"
+versionRange="[21,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.simpledrills]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.1]"
+ordering="NONE"
+side="BOTH"
